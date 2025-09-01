@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\bin\Debug\net9.0\ASS1.exe
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\bin\Debug\net9.0\ASS1.deps.json
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\bin\Debug\net9.0\ASS1.runtimeconfig.json
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\bin\Debug\net9.0\ASS1.dll
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\bin\Debug\net9.0\ASS1.pdb
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.AssemblyInfo.cs
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.dll
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\refint\ASS1.dll
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.pdb
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ASS1.genruntimeconfig.cache
+C:\Users\Dell\Desktop\NEW BEGINING\ASS1\obj\Debug\net9.0\ref\ASS1.dll
